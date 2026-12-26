@@ -182,7 +182,7 @@ One person can hold more than one role.
 | Decision | Recommendation |
 |---|---|
 | Brand name | "EV Charger Near Me", to match the domain |
-| First cities | Lahore, Karachi, Islamabad and Rawalpindi: the most registered chargers |
+| First cities | Lahore (52 registered chargers), Karachi (50), and Islamabad with Rawalpindi (54 together) |
 | First paying customer | EV dealers, with home charger installers second |
 | Who makes the calls | Two named people |
 | Hosting and monthly budget | Owner to decide |
