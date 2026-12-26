@@ -2,6 +2,8 @@
 
 Rebuild from zero. Written 26 December 2026.
 
+> **Current step:** the "chargers near me" site for Lahore, with a private call list for the team. It comes before the EV list, compare, calculator and dealer pages. Those follow once the Lahore calls show who wants the trial.
+
 ## 1. What we are building
 
 A website that helps people in Pakistan **find a working EV charger, choose an EV, and reach a real dealer or installer**.
@@ -137,8 +139,8 @@ This is income before salaries, hosting, marketing and tax.
 |---|---|---|
 | Backend and pages | Laravel, pages built on the server | The old site already uses Laravel; Google can read the pages directly |
 | Interactive parts | Small JavaScript pieces for map, compare and calculator | One error cannot blank a whole page, as happened on the old dealers page |
-| Admin | Filament | Ready-made admin screens for Laravel |
-| Database | PostgreSQL (MySQL is fine if hosting requires it) | Reliable, handles location search |
+| Admin | Our own call list screens; add Filament if we need more | Quick to use on a phone while calling |
+| Database | SQLite to start, MySQL when the team grows | No setup on normal hosting |
 | Map | Leaflet with a commercial map tile provider | Low cost, provider can be changed later |
 | Protection | Daily backups, error alerts, form spam limits, staff-only admin | Inquiries contain personal details |
 
@@ -152,7 +154,7 @@ This is income before salaries, hosting, marketing and tax.
 - **Dealer or installer:** name, city, address, phone, brands, plan, last checked
 - **Inquiry:** contact, city, need, consent, sent to, result
 
-A charger is public only if its status is Working and it was checked in the last 60 days. After that it is marked "needs recheck", and is hidden at 90 days.
+A charger is public only if its status is Working its exact location is saved, and it was checked in the last 90 days. The site now hides it at 90 days. A "needs recheck" reminder at 60 days comes later.
 
 ## 7. Who does what
 
@@ -184,7 +186,7 @@ One person can hold more than one role.
 | Decision | Recommendation |
 |---|---|
 | Brand name | "EV Charger Near Me", to match the domain |
-| First cities | Lahore (52 registered chargers), Karachi (50), and Islamabad with Rawalpindi (54 together) |
+| First cities | Lahore (54 registered chargers), Karachi (50), and Islamabad with Rawalpindi (54 together) |
 | First paying customer | EV dealers, with home charger installers second |
 | Who makes the calls | Two named people |
 | Hosting and monthly budget | Owner to decide |

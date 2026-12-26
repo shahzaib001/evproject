@@ -1,0 +1,658 @@
+[
+ {
+  "name": "PSO Sunshine, Girja Chowk",
+  "operator": "Sunshine Petroleum",
+  "address": "Sunshine Pso Petrol Pump Girja Chowk, Abid Majeed Road, Lahore Cantt.",
+  "city": "Lahore",
+  "power": "202 kW",
+  "registrations": [
+   "250219001/2025/C-14"
+  ],
+  "registered_until": "2026-12-05",
+  "source_note": null,
+  "latitude": 31.522175,
+  "longitude": 74.379048,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "PSO Magic River, M-2",
+  "operator": "Pso & Hubco",
+  "address": "Magic River F/S, Lahore-Islamabad Motorway, Lahore Bypass M-2 North Bound",
+  "city": "Lahore",
+  "power": "60 kW",
+  "registrations": [
+   "250224018/2025/C-19"
+  ],
+  "registered_until": "2025-10-21",
+  "source_note": null,
+  "latitude": 31.559556,
+  "longitude": 74.239071,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "PSO Bahria Town",
+  "operator": "Pso & Hubco",
+  "address": "Bahria Service Station, Plot 103A Bahria Town, Main Canal Road, Lahore",
+  "city": "Lahore",
+  "power": "60 kW",
+  "registrations": [
+   "250224017/2025/C-20"
+  ],
+  "registered_until": "2025-10-21",
+  "source_note": null,
+  "latitude": 31.381359,
+  "longitude": 74.186347,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Electric Energe, Faisal Town",
+  "operator": "Electric Energe Pvt Ltd",
+  "address": "Plaza No. 841, Block C, Faisal Town, Lahore",
+  "city": "Lahore",
+  "power": "1.8 kWh",
+  "registrations": [
+   "250421001/2025/C-28"
+  ],
+  "registered_until": "2025-12-08",
+  "source_note": "Listed at 1.8 kWh, so it may be very small or a mistake in the list.",
+  "latitude": 31.470006,
+  "longitude": 74.303914,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Malik Filling Station, Zarrar Shaheed Road",
+  "operator": "(Malik Enterprise) Flash Electric Vehicle Cahrging Network Pvt",
+  "address": "Malik Filling Station, Khasara# 3067,Zarar Shaheed Road, Beside Rangers",
+  "city": "Lahore",
+  "power": "50 kW",
+  "registrations": [
+   "250225002/2025/C-29"
+  ],
+  "registered_until": "2025-12-08",
+  "source_note": null,
+  "latitude": null,
+  "longitude": null,
+  "location_accuracy": null
+ },
+ {
+  "name": "Wasl Mobility, Ichhra",
+  "operator": "Wasl Mobility Modaraba",
+  "address": "Plot # 148-150, Situated Main Ferozepur Road, Ichhra, Lahore.",
+  "city": "Lahore",
+  "power": "3.3 kW",
+  "registrations": [
+   "250522001/2025/C-51(1-10)"
+  ],
+  "registered_until": "2026-12-18",
+  "source_note": "Listed at 3.3 kW, so probably slow charging for bikes.",
+  "latitude": 31.530555,
+  "longitude": 74.319,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Inverex Motors, Faisal Town",
+  "operator": "Inverex Motors (Private) Limited",
+  "address": "Plot 801 Faisal, Block C Town, Lahore, 54000",
+  "city": "Lahore",
+  "power": "180 kW",
+  "registrations": [
+   "250803001/2025/C-68"
+  ],
+  "registered_until": "2026-08-30",
+  "source_note": null,
+  "latitude": 31.470006,
+  "longitude": 74.303914,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "GO, Expo Center Johar Town",
+  "operator": "Gas & Oil Pakistan Ltd",
+  "address": "Plot # 74, Finance Trade Center, Opposite Expo Center, Johar Town.",
+  "city": "Lahore",
+  "power": "50 kW",
+  "registrations": [
+   "250919002/2025/C-78"
+  ],
+  "registered_until": "2026-04-13",
+  "source_note": null,
+  "latitude": 31.464917,
+  "longitude": 74.25988,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Shell, Shami Road",
+  "operator": "Wafi Energy Pakistan Limited",
+  "address": "Shami Road Lahore",
+  "city": "Lahore",
+  "power": "180 kW",
+  "registrations": [
+   "250901001/2025/C-94"
+  ],
+  "registered_until": "2026-09-14",
+  "source_note": null,
+  "latitude": 31.5187,
+  "longitude": 74.368447,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Shell, DHA Phase 5",
+  "operator": "Wafi Energy Pakistan Limited",
+  "address": "St 16, Road, Education Avenue Phase 5 D.H.A, Lahore, Pakistan",
+  "city": "Lahore",
+  "power": "60 kW",
+  "registrations": [
+   "250901002/2025/C-95"
+  ],
+  "registered_until": "2026-09-14",
+  "source_note": null,
+  "latitude": 31.463463,
+  "longitude": 74.410426,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Shell, Model Town Link Road",
+  "operator": "Wafi Energy Pakistan Limited",
+  "address": "Model Town Ferozepur Link Rd, Block J Model Town, Lahore, Pakistan",
+  "city": "Lahore",
+  "power": "60 kW",
+  "registrations": [
+   "250901003/2025/C-96"
+  ],
+  "registered_until": "2026-09-14",
+  "source_note": null,
+  "latitude": 31.469003,
+  "longitude": 74.317478,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Otto Pakistan, Gulberg II",
+  "operator": "Otto Pakistan",
+  "address": "4D Zhaoor Elahi Road, Gulberg II, Lahore",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "251202001/2025/C-98"
+  ],
+  "registered_until": "2026-06-14",
+  "source_note": null,
+  "latitude": 31.527184,
+  "longitude": 74.33295,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Vital Petrol Pump, Mohlanwal Road",
+  "operator": "Vital Petrole Pump",
+  "address": "At Mouza Amar Kot , On Mohlanwal Road ( Canal Road ) From Thokar Niaz Baig To",
+  "city": "Lahore",
+  "power": "60 kW, 420 kW And 180 kW",
+  "registrations": [
+   "251231001/2026/C-100",
+   "260611001/2026/C-165(1-2)"
+  ],
+  "registered_until": "2027-01-26",
+  "source_note": "Listed twice under different owners. Ask who runs it now.",
+  "latitude": 31.40823,
+  "longitude": 74.140571,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Gugo, Kamahan Interchange",
+  "operator": "Gugo Industries (Pvt.) Ltd.",
+  "address": "Shop No: 2-3-4, Moza Atta Buksh Road, Kamahan Interchange, Ring Road, Lahore",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "260225001/2026/C-108"
+  ],
+  "registered_until": "2026-09-14",
+  "source_note": null,
+  "latitude": 31.452025,
+  "longitude": 74.392161,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Daewoo Terminal, Multan Road",
+  "operator": "Daewoo Bus Service Ltd",
+  "address": "Daewoo Pak Bus Services Mouza Niaz Baig 14-Km Multan Road Lahore",
+  "city": "Lahore",
+  "power": "360 kW, 240 kW",
+  "registrations": [
+   "260127001/2026/C-109",
+   "261007008/2026/C-280"
+  ],
+  "registered_until": "2027-04-18",
+  "source_note": "Two registrations at or near the terminal: Daewoo and 12th Avenue. Confirm if they are one place.",
+  "latitude": 31.469169,
+  "longitude": 74.238335,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Go Green, Mall of Lahore",
+  "operator": "Go Green Avenue Private Limited",
+  "address": "Mall Of Lahore, 94-D Main Boulevard, Gulberg 03, Lahore.",
+  "city": "Lahore",
+  "power": "200 kW, 160 kW",
+  "registrations": [
+   "260417001/2026/C-134",
+   "261019004/2026/C-301"
+  ],
+  "registered_until": "2027-04-25",
+  "source_note": "The list says Gulberg, but the map shows this mall in Cantt. The second registration gives an office address, so it may not be a charger site.",
+  "latitude": 31.529388,
+  "longitude": 74.378437,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Go Green, Hascol Lalik Chowk DHA",
+  "operator": "Go Green Avenue Private Limited",
+  "address": "Hascol Lalik Chowk, Main Boulevard DHA, Lahore.",
+  "city": "Lahore",
+  "power": "150 kW",
+  "registrations": [
+   "260417004/2026/C-137"
+  ],
+  "registered_until": "2026-11-14",
+  "source_note": null,
+  "latitude": 31.476647,
+  "longitude": 74.405202,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Go Green, Packages Mall",
+  "operator": "Go Green Avenue Private Limited",
+  "address": "Packages Mall, Walton Road, Lahore, Pakistan.",
+  "city": "Lahore",
+  "power": "260 kW",
+  "registrations": [
+   "260414001/2026/C-138"
+  ],
+  "registered_until": "2026-11-14",
+  "source_note": null,
+  "latitude": 31.471391,
+  "longitude": 74.356638,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Total PARCO, MM Alam Road",
+  "operator": "Parco Gunvor Limited",
+  "address": "Plot No. 22/C/3 Mm Alam Road Gulberg-III Lahore",
+  "city": "Lahore",
+  "power": "60 kW",
+  "registrations": [
+   "260427001/2026/C-142"
+  ],
+  "registered_until": "2026-11-10",
+  "source_note": null,
+  "latitude": 31.516903,
+  "longitude": 74.351963,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Olympia Chemicals, Davis Road",
+  "operator": "Olympia Chemicals Limited",
+  "address": "25 - A - Davis Road, Lahore",
+  "city": "Lahore",
+  "power": "160 kW",
+  "registrations": [
+   "260430001/2026/C-144"
+  ],
+  "registered_until": "2026-11-29",
+  "source_note": "May be a company office. Ask if the public can use it.",
+  "latitude": 31.561779,
+  "longitude": 74.336893,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Euro Oil, Askari XI",
+  "operator": "Euro Oil Pvt Limited",
+  "address": "Euro-18 Fuel Station, Sector A Askari Xi, Lahore, Pakistan",
+  "city": "Lahore",
+  "power": "180 kW, 240 kW",
+  "registrations": [
+   "260402001/2026/C-146",
+   "260616003/2026/C-166",
+   "260616001/2026/C-323",
+   "260616002/2026/C-325",
+   "261103008/2026/C-326"
+  ],
+  "registered_until": "2027-05-18",
+  "source_note": "Listed five times for the same station.",
+  "latitude": null,
+  "longitude": null,
+  "location_accuracy": null
+ },
+ {
+  "name": "Skypower, Halloki",
+  "operator": "Skypower",
+  "address": "Plot#4536, Race Course Road, Halloki Lahore, Pakistan",
+  "city": "Lahore",
+  "power": "180 kW",
+  "registrations": [
+   "260513002/2026/C-148"
+  ],
+  "registered_until": "2026-11-29",
+  "source_note": null,
+  "latitude": 31.371567,
+  "longitude": 74.283163,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Paramount Developments, Nawab Town",
+  "operator": "Paramount Developments",
+  "address": "7-A Block D Nawab Town, Main Raiwind Road Lahore",
+  "city": "Lahore",
+  "power": "80 kW",
+  "registrations": [
+   "260603002/2026/C-163"
+  ],
+  "registered_until": "2027-01-26",
+  "source_note": null,
+  "latitude": 31.452461,
+  "longitude": 74.252558,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Ahmad Ahsan (land record address)",
+  "operator": "Ahmad Ahsan",
+  "address": "Khewat No 1229/1204, 1228/1203 Khatoonee No 1361-1365-1366 Khasra No 4345, 4346",
+  "city": "Lahore",
+  "power": "240 kW",
+  "registrations": [
+   "260611005/2026/C-164"
+  ],
+  "registered_until": "2027-01-26",
+  "source_note": "The list gives only land record numbers, so the place is unknown. Leave this until last.",
+  "latitude": null,
+  "longitude": null,
+  "location_accuracy": null
+ },
+ {
+  "name": "Shell, Ghazi Road DHA Phase 2",
+  "operator": "Shell Pakistan Limited",
+  "address": "Shell Ghazi Rd, Sector S Dha Phase 2, Lahore, Pakistan",
+  "city": "Lahore",
+  "power": "180 kW, 240 kW",
+  "registrations": [
+   "260603001/2026/C-167",
+   "261103010/2026/C-324"
+  ],
+  "registered_until": "2027-05-17",
+  "source_note": null,
+  "latitude": 31.460832,
+  "longitude": 74.359285,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Clover Vault, Central Park",
+  "operator": "Clover Pakistan Limited",
+  "address": "Clover Vault Ev Charger Station No-3 Central Park Housing Society Lahore",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "260621006/2026/C-173",
+   "260621005/2026/C-174",
+   "260621003/2026/C-175",
+   "260621004/2026/C-176"
+  ],
+  "registered_until": "2027-01-26",
+  "source_note": "Three stations in the same housing society.",
+  "latitude": null,
+  "longitude": null,
+  "location_accuracy": null
+ },
+ {
+  "name": "Shell, Al Hamra Town",
+  "operator": "Wafi Energy Pakistan Limited",
+  "address": "Al Hamra Town Edhi Road, Lahore",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "260514001/2026/C-179"
+  ],
+  "registered_until": "2027-01-26",
+  "source_note": null,
+  "latitude": 31.451807,
+  "longitude": 74.240844,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Jinnah Terminal, Thokar Niaz Baig",
+  "operator": "Punjab Masstransit Authority",
+  "address": "Jinnah Terminal Thokar Niaz Baig, Multan Road Lahore",
+  "city": "Lahore",
+  "power": "320 kW (9) 160 kW (39)",
+  "registrations": [
+   "260703001/2026/C-184(1-48)"
+  ],
+  "registered_until": "2027-01-26",
+  "source_note": "Government bus terminal. Probably only for buses.",
+  "latitude": 31.466562,
+  "longitude": 74.225684,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Shell, PIA Road Johar Town",
+  "operator": "Wafi Energy Pakistan Limited",
+  "address": "Ghousia Town Housing Scheme, Mohammad Ali Johar Town, Pia Road Lahore",
+  "city": "Lahore",
+  "power": "60 kW",
+  "registrations": [
+   "260707002/2026/C-187"
+  ],
+  "registered_until": "2027-01-26",
+  "source_note": null,
+  "latitude": 31.463161,
+  "longitude": 74.293917,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Defence Motors, DHA Phase 5",
+  "operator": "Defence Motors",
+  "address": "Jutt Plaza, I Ring Road Adj. Sector-M, Leel Phase-5, Dha, Lahore",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "260819001/2026/C-213"
+  ],
+  "registered_until": "2027-03-15",
+  "source_note": null,
+  "latitude": 31.452923,
+  "longitude": 74.413334,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "GO, Maulana Shaukat Ali Road",
+  "operator": "Gas & Oil Pakistan Ltd",
+  "address": "Plot No 251, 252 & 250/A, Block E Moulana Shaukat Ali Road, Johar Town",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "260819004/2026/C-214"
+  ],
+  "registered_until": "2027-03-15",
+  "source_note": null,
+  "latitude": 31.472038,
+  "longitude": 74.302994,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Creative Electronics, Kot Lakhpat",
+  "operator": "Creative Electronics",
+  "address": "160/S, Quaid-E-Azam Industrial Esate, Kot Lakhpat Lahore, Pakistan",
+  "city": "Lahore",
+  "power": "180 kW",
+  "registrations": [
+   "260821014/2026/C-215"
+  ],
+  "registered_until": "2027-03-03",
+  "source_note": "May be a company site. Ask if the public can use it.",
+  "latitude": 31.466419,
+  "longitude": 74.338257,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Waqas Khaleeq, Johar Town",
+  "operator": "Waqas Khaleeq",
+  "address": "497-A, Revenue Employees Cooperative Housing Society, Block D-1, Phase-1, Johar",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "260827004/2026/C-237"
+  ],
+  "registered_until": "2027-03-10",
+  "source_note": null,
+  "latitude": 31.463161,
+  "longitude": 74.293917,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Waqas Khaleeq, OPF Housing Society",
+  "operator": "Waqas Khaleeq",
+  "address": "Overseas Pakistanis Foundation Opf Housing Society",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "260827005/2026/C-238"
+  ],
+  "registered_until": "2027-03-10",
+  "source_note": null,
+  "latitude": null,
+  "longitude": null,
+  "location_accuracy": null
+ },
+ {
+  "name": "Tariq Hanif, Ibn-e-Battuta Mall",
+  "operator": "Tariq Hanif",
+  "address": "Ibn E Btuta Mall, East, Canal Bank Rd, Extension Izmir, Lahore, 53700, Pakistan",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "260904001/2026/C-249"
+  ],
+  "registered_until": "2027-03-15",
+  "source_note": null,
+  "latitude": 31.411111,
+  "longitude": 74.177029,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Allied Petroleum, Wahdat Road",
+  "operator": "Allied Petroleum (Pvt) Ltd.",
+  "address": "At Plot No. 4, Kamran Block, Wahdat Road, Allama Iqbal Town, Lahore.",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "260519004/2026/C-258"
+  ],
+  "registered_until": "2027-03-22",
+  "source_note": null,
+  "latitude": 31.523152,
+  "longitude": 74.289075,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Fivo Energy, Valencia Town",
+  "operator": "Fivo Energy (Smc Private) Limited Through Muhammad Ali",
+  "address": "119-A1 Valencia Town,Lahore",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "260914002/2026/C-261(1-2)"
+  ],
+  "registered_until": "2027-03-22",
+  "source_note": null,
+  "latitude": 31.406737,
+  "longitude": 74.270068,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Punjab Transport Company, Township",
+  "operator": "Punjab Transport Company",
+  "address": "PTC Headquarter, Hamdard Chowk, Madr-e- Millat Road, Township, Lahore",
+  "city": "Lahore",
+  "power": "160 kW(9) 320 KW (1)",
+  "registrations": [
+   "260929003/2026/C-266(1-10)"
+  ],
+  "registered_until": "2027-04-11",
+  "source_note": "Government bus depot. Probably only for buses.",
+  "latitude": 31.447039,
+  "longitude": 74.320433,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "OMCO Motors, Pine Avenue",
+  "operator": "OMCO Motors",
+  "address": "100 meters, Pine Avenue Road, Near Valencia Roundabout, Lahore",
+  "city": "Lahore",
+  "power": "120 kW",
+  "registrations": [
+   "261001001/2026/C-275"
+  ],
+  "registered_until": "2027-04-11",
+  "source_note": null,
+  "latitude": 31.398961,
+  "longitude": 74.248631,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "OTO Station, Kahna Nau",
+  "operator": "Kashtakar Traders",
+  "address": "OTO Station KASHTAKAR TRADERS KAHNA NOA, ADDA NASEEBABAD",
+  "city": "Lahore",
+  "power": "180 kW",
+  "registrations": [
+   "261002002/2026/C-276"
+  ],
+  "registered_until": "2027-04-11",
+  "source_note": null,
+  "latitude": 31.352336,
+  "longitude": 74.372561,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Total PARCO, Raiwind",
+  "operator": "Parco Gunvor Limited",
+  "address": "Khasra no. 395, situated at Mouza Jaliana, Tehsil Raiwand, District Lahore",
+  "city": "Lahore",
+  "power": "60 kW",
+  "registrations": [
+   "261023008/2026/C-309"
+  ],
+  "registered_until": "2027-05-05",
+  "source_note": null,
+  "latitude": 31.244358,
+  "longitude": 74.213813,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "Seasons Premium Motors, Multan Road",
+  "operator": "Seasons Premium Motors Pvt Ltd C/O Salman Tariq",
+  "address": "At 18.5 KM Multan Road Lahore",
+  "city": "Lahore",
+  "power": "160 kW",
+  "registrations": [
+   "261111004/2026/C-353"
+  ],
+  "registered_until": "2027-05-29",
+  "source_note": "Listed at 18.5 km Multan Road.",
+  "latitude": 31.432583,
+  "longitude": 74.174348,
+  "location_accuracy": "area"
+ },
+ {
+  "name": "N-AQS, Excise and Taxation Society",
+  "operator": "N-AQS C/O Naveed Shehzad Mirza",
+  "address": "187 Excise & Taxation Employees Cooperative Housing Society, Main Abdul",
+  "city": "Lahore",
+  "power": "160 kW",
+  "registrations": [
+   "261116002/2026/C-359"
+  ],
+  "registered_until": "2027-05-30",
+  "source_note": null,
+  "latitude": null,
+  "longitude": null,
+  "location_accuracy": null
+ }
+]
