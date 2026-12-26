@@ -83,7 +83,7 @@
     });
     var pts = seen.map(point);
     if (me) pts = [me].concat(pts.slice(0, 5));
-    if (pts.length) map.fitBounds(pts, { paddingTopLeft: [45, 105], paddingBottomRight: [45, 50], maxZoom: 14 });
+    if (pts.length) map.fitBounds(pts, { paddingTopLeft: [45, 105], paddingBottomRight: [45, 50], maxZoom: 14, animate: false });
   }
 
   function start(p, label) {
