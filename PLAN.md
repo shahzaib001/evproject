@@ -76,7 +76,7 @@ Route planner, mobile app, user accounts, online payments, used EV marketplace, 
 
 Runs alongside Phase 1. Build in this order, so there is something to show early:
 
-1. Project setup, database, admin login
+1. Design direction and key screens (home, charger map, charger page, EV page), approved by the owner; then project setup, database, admin login
 2. Admin screens and spreadsheet import (chargers marked "Working" only)
 3. Charger map, charger pages, city pages
 4. EV list, detail and compare
@@ -161,6 +161,7 @@ One person can hold more than one role.
 | Role | Work |
 |---|---|
 | Project owner | Decisions, priorities, approving each finish test |
+| Designer (Claude) | Look and feel, page layouts, phone design, logo direction, accessibility |
 | Developer (Claude) | Build, tests, spreadsheet import, fixes, deployment setup and instructions |
 | Hosting owner (your team) | Hosting account, domain, passwords, approving each release |
 | Data checker (2 during Phase 1) | Calls, spreadsheet, monthly rechecks |
