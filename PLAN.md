@@ -154,7 +154,7 @@ This is income before salaries, hosting, marketing and tax.
 - **Dealer or installer:** name, city, address, phone, brands, plan, last checked
 - **Inquiry:** contact, city, need, consent, sent to, result
 
-A charger is public only if its status is Working its exact location is saved, and it was checked in the last 90 days. The site now hides it at 90 days. A "needs recheck" reminder at 60 days comes later.
+A charger is public only if its status is Working, its exact location is saved, and it was checked in the last 90 days. A "needs recheck" reminder at 60 days comes later.
 
 ## 7. Who does what
 
