@@ -161,7 +161,8 @@ One person can hold more than one role.
 | Role | Work |
 |---|---|
 | Project owner | Decisions, priorities, approving each finish test |
-| Developer | Build, tests, hosting, backups |
+| Developer (Claude) | Build, tests, spreadsheet import, fixes, deployment setup and instructions |
+| Hosting owner (your team) | Hosting account, domain, passwords, approving each release |
 | Data checker (2 during Phase 1) | Calls, spreadsheet, monthly rechecks |
 | Sales | Dealer and installer trials, then paid plans |
 | Content | Guides, city pages, social posts |
