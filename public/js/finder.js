@@ -6,6 +6,9 @@
   var status = document.getElementById('locate-status');
   var area = document.getElementById('area');
   var chips = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+  var title = document.getElementById('title');
+  var startButton = document.getElementById('start');
+  var team = document.querySelector('.finder').dataset.team === '1';
   var none = document.getElementById('none');
   var me = null, meMarker = null, map = null, markers = {};
 
@@ -17,9 +20,20 @@
     return 12742 * Math.asin(Math.sqrt(h));
   }
 
+  function dot(row) { return L.divIcon({ className: 'pin ' + row.dataset.status, iconSize: [20, 20] }); }
+
+  // The five nearest chargers show their distance on the map; the rest stay small dots.
+  function flag(row, first) {
+    var tag = document.createElement('span');
+    tag.className = first ? 'flag first' : 'flag';
+    tag.textContent = row._text.replace('About ', '~');
+    return L.divIcon({ className: 'flagwrap', html: tag, iconSize: [0, 0] });
+  }
+
   if (window.L) {
-    map = L.map('map', { scrollWheelZoom: false }).setView([31.49, 74.31], 11);
+    map = L.map('map', { zoomControl: false }).setView([31.49, 74.31], 11);
     map.attributionControl.setPrefix(false);
+    L.control.zoom({ position: 'bottomleft' }).addTo(map);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
     }).addTo(map);
@@ -31,7 +45,7 @@
       link.textContent = row.dataset.name;
       markers[row.dataset.id] = L.marker(p, {
         title: row.dataset.name, alt: row.dataset.name,
-        icon: L.divIcon({ className: 'pin ' + row.dataset.status + (row.dataset.exact === '1' ? '' : ' rough'), iconSize: [22, 22] })
+        icon: dot(row)
       }).bindPopup(link);
     });
   } else {
@@ -51,9 +65,8 @@
     rows.forEach(function (row) {
       var p = point(row), d = me && p ? km(me, p) : null, rough = row.dataset.exact !== '1';
       row._d = d === null ? Infinity : d;
-      var text = d === null ? '–' : (d < 10 && !rough ? d.toFixed(1) : String(Math.max(rough ? 1 : 0, Math.round(d))));
-      row.querySelector('.sign b').textContent = (d !== null && rough ? '~' : '') + text;
-      row.querySelector('.dist').textContent = d === null ? '' : (rough ? 'About ' : '') + text + ' km away.';
+      row._text = d === null ? '' : (rough ? 'About ' + Math.max(1, Math.round(d)) : (d < 10 ? d.toFixed(1) : Math.round(d))) + ' km';
+      row.querySelector('.dist').textContent = row._text;
       row.hidden = !matches(row, f);
       if (!row.hidden) shown.push(row);
       var m = markers[row.dataset.id];
@@ -61,38 +74,46 @@
     });
     if (me) rows.sort(function (a, b) { return a._d === b._d ? 0 : a._d - b._d; }).forEach(function (r) { list.appendChild(r); });
     none.hidden = shown.length > 0;
+    if (me && !team) title.textContent = rows.length + (rows.length === 1 ? ' working charger' : ' working chargers');
     if (!map) return;
-    var pts = (me ? rows : shown).filter(function (r) { return !r.hidden; }).map(point).filter(Boolean);
+    var seen = rows.filter(function (r) { return !r.hidden && point(r); });
+    seen.forEach(function (r, i) {
+      var near = me && i < 5;
+      markers[r.dataset.id].setIcon(near ? flag(r, i === 0) : dot(r)).setZIndexOffset(near ? 500 - i : 0);
+    });
+    var pts = seen.map(point);
     if (me) pts = [me].concat(pts.slice(0, 5));
-    if (pts.length) map.fitBounds(pts, { padding: [30, 30], maxZoom: 14 });
+    if (pts.length) map.fitBounds(pts, { paddingTopLeft: [45, 105], paddingBottomRight: [45, 50], maxZoom: 14 });
   }
 
   function start(p, label) {
     me = p;
     status.textContent = label;
+    startButton.hidden = true;
     if (map) {
       if (meMarker) meMarker.remove();
-      meMarker = L.marker(p, { icon: L.divIcon({ className: 'pin me', iconSize: [18, 18] }), title: 'Your starting point', alt: 'Your starting point', zIndexOffset: 1000 }).addTo(map);
+      meMarker = L.marker(p, { icon: L.divIcon({ className: 'pin me', iconSize: [18, 18] }), title: 'Your starting point', alt: 'Your starting point', zIndexOffset: -1000 }).addTo(map);
     }
     try { sessionStorage.setItem('start', JSON.stringify([p, label, area.value])); } catch (e) { /* private mode */ }
     draw();
   }
 
-  document.getElementById('locate').addEventListener('click', function () {
+  function locate() {
     if (!navigator.geolocation) { status.textContent = 'This browser cannot share a location. Choose an area instead.'; return; }
     status.textContent = 'Finding your location…';
     navigator.geolocation.getCurrentPosition(function (r) {
       area.value = '';
-      start([r.coords.latitude, r.coords.longitude], 'Nearest to you first. Distances are in a straight line.');
+      start([r.coords.latitude, r.coords.longitude], 'Nearest to you first, in a straight line.');
     }, function (e) {
       status.textContent = e.code === 1
-        ? 'Location is blocked. Allow it in your browser settings, or choose an area.'
-        : 'We could not find your location. Try again, or choose an area.';
+        ? 'Location is blocked. Allow it in your browser settings, or choose an area on the map.'
+        : 'We could not find your location. Try again, or choose an area on the map.';
     }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 60000 });
-  });
+  }
+  document.querySelectorAll('[data-locate]').forEach(function (b) { b.addEventListener('click', locate); });
 
   area.addEventListener('change', function () {
-    if (area.value) start(area.value.split(',').map(Number), 'Nearest to ' + area.options[area.selectedIndex].text + ' first. Distances are in a straight line.');
+    if (area.value) start(area.value.split(',').map(Number), 'Nearest to ' + area.options[area.selectedIndex].text + ' first, in a straight line.');
   });
 
   chips.forEach(function (chip) {
@@ -108,4 +129,9 @@
     if (saved) { area.value = saved[2]; start(saved[0], saved[1]); return; }
   } catch (e) { /* nothing saved */ }
   draw();
+
+  // People who already allowed location do not need to tap again.
+  if (navigator.permissions && navigator.permissions.query) {
+    navigator.permissions.query({ name: 'geolocation' }).then(function (p) { if (p.state === 'granted' && !me) locate(); }).catch(function () {});
+  }
 })();

@@ -1,16 +1,13 @@
 @extends('layout')
 @section('title', 'EV chargers near me in Lahore')
+@section('body', $chargers->isEmpty() ? '' : 'map')
 @section('content')
-<div class="head">
-  <h1>EV chargers near you</h1>
-  <p>Starting in Lahore. We call every charger before we list it.</p>
-</div>
 @if ($chargers->isEmpty())
-  <section class="empty">
-    <h2>We're calling Lahore's chargers now</h2>
-    <p>Chargers appear here once we've confirmed they work, are open to the public, and where exactly they are.</p>
-    @auth<a class="btn" href="{{ route('team.index') }}">Open the call list</a>@endauth
-  </section>
+  <article class="page">
+    <h1>We're calling Lahore's chargers now</h1>
+    <p class="lead">A charger appears here once we've confirmed that it works, that anyone can use it, and exactly where it is.</p>
+    @auth<p class="acts"><a class="btn" href="{{ route('team.index') }}">Open the call list</a></p>@endauth
+  </article>
 @else
   @include('partials.finder', ['team' => false])
 @endif

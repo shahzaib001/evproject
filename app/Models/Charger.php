@@ -72,6 +72,22 @@ class Charger extends Model
         return self::TRIALS[$this->trial] ?? $this->trial;
     }
 
+    public function priceLabel(): ?string
+    {
+        return $this->price_per_kwh ? 'PKR '.rtrim(rtrim(number_format($this->price_per_kwh, 2), '0'), '.').' per unit' : null;
+    }
+
+    public function checkedLabel(): string
+    {
+        $days = (int) $this->checked_at->copy()->startOfDay()->diffInDays(now()->startOfDay());
+
+        return match ($days) {
+            0 => 'Checked today',
+            1 => 'Checked yesterday',
+            default => "Checked {$days} days ago",
+        };
+    }
+
     public function hasExactLocation(): bool
     {
         return $this->location_accuracy === 'exact' && $this->latitude !== null;
